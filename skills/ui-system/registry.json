@@ -1,0 +1,310 @@
+{
+  "_about": "سجل أدوات الواجهات المشترك لكل المشاريع. الإصدارات مثبتة؛ تحديثها بمراجعة ثم تعديل هذا الملف وbootstrap/external.sh معًا. تاريخ الفحص 2026-11-29.",
+  "checked": "2026-11-29",
+  "tools": [
+    {
+      "id": "shadcn",
+      "name": "shadcn/ui",
+      "role": "base-components",
+      "status": "approved",
+      "license": "MIT",
+      "active": "آخر commit 2026-11-25",
+      "pin": {
+        "cli": "shadcn@4.23.1",
+        "skill_repo": "shadcn-ui/ui",
+        "skill_sha": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "skill_path": "skills/shadcn"
+      },
+      "claude": "مهارة رسمية (shadcn) مثبتة عالميًا + MCP رسمي داخل الـ CLI: `npx shadcn@4.23.1 mcp init --client claude` (يُكتب في .mcp.json للمشروع)",
+      "requires": {
+        "react": ">=18",
+        "tailwind": [
+          "v3",
+          "v4"
+        ]
+      },
+      "frameworks": [
+        "next",
+        "vite-react",
+        "remix",
+        "astro-react",
+        "tanstack"
+      ],
+      "rtl": "مدعوم: `shadcn init --rtl` و DirectionProvider",
+      "install_where": "داخل المشروع فقط (ينسخ كود المكونات للمشروع)",
+      "conflicts": [
+        "@mui/material",
+        "@chakra-ui/react",
+        "antd",
+        "@mantine/core",
+        "react-bootstrap",
+        "@nextui-org/react",
+        "@heroui/react"
+      ]
+    },
+    {
+      "id": "magicui",
+      "name": "Magic UI",
+      "role": "motion-components",
+      "status": "approved",
+      "license": "MIT",
+      "active": "آخر commit 2026-11-28",
+      "pin": {
+        "registry": "@magicui (عبر shadcn@4.23.1)",
+        "mcp": "@magicuidesign/mcp@2.1.1",
+        "skill_repo": "magicuidesign/magicui",
+        "skill_sha": "1278d872938a718a27fd026da314f3c0f48d85e6",
+        "skill_path": "skills/magic-ui"
+      },
+      "claude": "مهارة رسمية (magic-ui) مثبتة عالميًا + MCP رسمي اختياري لكل مشروع: `claude mcp add magicui -- npx -y @magicuidesign/mcp@2.1.1`",
+      "requires": {
+        "react": ">=18",
+        "tailwind": [
+          "v4",
+          "v3"
+        ],
+        "motion": ">=12"
+      },
+      "frameworks": [
+        "next",
+        "vite-react"
+      ],
+      "install_where": "داخل المشروع، مكوّن مكوّن عبر shadcn add"
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "role": "motion-components",
+      "status": "approved",
+      "license": "MIT",
+      "active": "آخر commit 2026-09-28 (أبطأ نشاطًا)",
+      "pin": {
+        "registry": "https://motion-primitives.com/c/<name>.json عبر shadcn@4.23.1",
+        "repo_sha": "120f64f6ca60348e251f929e9c81f11ccbe45eda"
+      },
+      "claude": "لا مهارة ولا MCP رسمي؛ يُستخدم عبر shadcn CLI/MCP",
+      "requires": {
+        "react": ">=18",
+        "tailwind": [
+          "v4",
+          "v3"
+        ],
+        "motion": ">=12"
+      },
+      "frameworks": [
+        "next",
+        "vite-react"
+      ],
+      "install_where": "داخل المشروع، مكوّن مكوّن"
+    },
+    {
+      "id": "motion",
+      "name": "Motion (motion.dev)",
+      "role": "animation-engine",
+      "status": "approved",
+      "license": "MIT",
+      "active": "motion@14.14.0 بتاريخ 2026-11-13",
+      "pin": {
+        "npm": "motion@14.14.0",
+        "ai_kit_repo": "motiondivision/ai-kit",
+        "ai_kit_sha": "293de53a125d2f1626a5a315fe33d99b0b5349a6",
+        "skills": [
+          "animate",
+          "css-spring"
+        ]
+      },
+      "claude": "مهارتا animate وcss-spring المجانيتان مثبتتان عالميًا. MCP المجاني (`npx motion-ai@14.5.0`) يتصل بـ motion.dev المحجوب من بيئة Default حاليًا. Motion+ والتدقيق MotionScore مدفوعان: مستبعدان.",
+      "requires": {
+        "react": ">=18 لـ motion/react؛ أو JS خالص لـ motion (يعمل بلا إطار)"
+      },
+      "frameworks": [
+        "any"
+      ],
+      "notes": "framer-motion هو الاسم القديم للحزمة نفسها: لا يُجمع مع motion في مشروع واحد.",
+      "install_where": "داخل المشروع عند حاجة حقيقية لا تكفيها CSS"
+    },
+    {
+      "id": "reactbits",
+      "name": "React Bits",
+      "role": "special-effects",
+      "status": "conditional",
+      "license": "MIT + Commons Clause (الاستخدام داخل منتج مسموح، وبيع المكونات نفسها ممنوع)",
+      "active": "آخر commit 2026-11-28",
+      "pin": {
+        "registry": "@react-bits/<Name>-TS-TW عبر shadcn@4.23.1",
+        "repo_sha": "8252a56864a29d98e990b88e7c45bb0ddb81a124"
+      },
+      "claude": "يعمل عبر shadcn MCP بإضافة registry في components.json",
+      "requires": {
+        "react": ">=18",
+        "tailwind": "اختياري: نكهتا TW وCSS"
+      },
+      "frameworks": [
+        "next",
+        "vite-react"
+      ],
+      "install_where": "مؤثر واحد لحاجة حقيقية (Hero أو صفحة هبوط)، لا في لوحات الإدارة",
+      "warning": "حزمة npm باسم react-bits ليست هذه المكتبة (مشروع آخر قديم): لا تثبتها."
+    },
+    {
+      "id": "aceternity",
+      "name": "Aceternity UI",
+      "role": "special-effects",
+      "status": "conditional",
+      "license": "مكونات مجانية + Pro مدفوع؛ لا مستودع مصدر عام. تعذر قراءة صفحة الترخيص من البيئة (النطاق محجوب): تُراجع قبل أول استخدام",
+      "active": "غير متحقق من البيئة",
+      "pin": {
+        "registry": "عبر shadcn@4.23.1 من registry الموقع بعد التحقق"
+      },
+      "claude": "لا تكامل رسمي متحقق منه",
+      "requires": {
+        "react": ">=18",
+        "tailwind": [
+          "v4",
+          "v3"
+        ],
+        "motion": ">=12"
+      },
+      "frameworks": [
+        "next"
+      ],
+      "install_where": "عند حاجة حقيقية فقط وبعد مراجعة الترخيص؛ Pro ممنوع دون إذن المالك"
+    },
+    {
+      "id": "ui-moments",
+      "name": "UI Moments",
+      "role": "reference",
+      "status": "reference",
+      "license": "MIT (الأمثلة المبنية على مكتبات أخرى تحمل تراخيصها، انظر CREDITS.md)",
+      "active": "آخر commit 2026-11-28",
+      "pin": {
+        "repo": "guanmo-ai/ui-moments",
+        "sha": "a82d4693aa965034e676f0abf3bd4fcbdac8243c"
+      },
+      "claude": "لا تكامل؛ مصدر إلهام وأمثلة HTML مستقلة تناسب المشاريع بلا إطار",
+      "frameworks": [
+        "any"
+      ],
+      "install_where": "لا يُثبّت؛ يُنسخ نمط واحد يدويًا بعد مراجعة ترخيصه"
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "role": "design-review",
+      "status": "approved",
+      "license": "Apache-2.0",
+      "active": "4.12.0 بتاريخ 2026-11-28",
+      "pin": {
+        "skill_repo": "pbakaus/impeccable",
+        "skill_sha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+        "skill_path": "plugin/skills/impeccable",
+        "cli": "impeccable@4.12.0"
+      },
+      "claude": "مهارة /impeccable مثبتة عالميًا (critique وaudit وpolish ...). محرك الفحص الآلي ثنائي منزّل: المصنِّف منعه في الحاوية، فيعمل في GitHub Actions أو داخل جلسة المشروع بموافقة المالك",
+      "frameworks": [
+        "any"
+      ],
+      "install_where": "المهارة عالميًا؛ الـ CLI في CI فقط"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "role": "visual-testing",
+      "status": "approved",
+      "license": "Apache-2.0",
+      "active": "1.65.1 بتاريخ 2026-11-29",
+      "pin": {
+        "preinstalled": "require('playwright') + /opt/pw-browsers/chromium",
+        "axe": "@axe-core/playwright@4.14.1"
+      },
+      "claude": "مثبت مسبقًا في كل حاوية؛ سكربت ui-system/scripts/visual.cjs يلتقط الجوال/التابلت/الكمبيوتر × RTL/LTR",
+      "frameworks": [
+        "any"
+      ],
+      "install_where": "لا تثبيت عالمي؛ المشروع يستخدم نسخته إن وُجدت ولا يُضاف إصدار ثانٍ"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Motion+ / MotionScore",
+      "why": "اشتراك مدفوع؛ لا اشتراكات دون إذن المالك"
+    },
+    {
+      "name": "Aceternity Pro",
+      "why": "مدفوع"
+    },
+    {
+      "name": "حزمة npm react-bits",
+      "why": "مشروع مختلف قديم (2022) يحمل الاسم نفسه"
+    },
+    {
+      "name": "magicui-cli",
+      "why": "قديم (2024)؛ استُبدل بـ shadcn registry و@magicuidesign/mcp"
+    },
+    {
+      "name": "@21st-dev/magic",
+      "why": "خدمة توليد مكونات بمفتاح API؛ تكرر وظيفة shadcn MCP"
+    },
+    {
+      "name": "تثبيت أي مكتبة مكونات عالميًا",
+      "why": "المكونات تُنسخ داخل المشروع؛ النسخ العالمي يكرر الاعتماديات"
+    }
+  ],
+  "one_per_function": {
+    "base-components": [
+      "shadcn",
+      "@mui/material",
+      "@chakra-ui/react",
+      "antd",
+      "@mantine/core",
+      "react-bootstrap",
+      "@heroui/react",
+      "@nextui-org/react",
+      "vuetify",
+      "primevue",
+      "bootstrap"
+    ],
+    "animation-engine": [
+      "motion",
+      "framer-motion",
+      "gsap",
+      "animejs",
+      "@react-spring/web",
+      "popmotion"
+    ],
+    "icons": [
+      "lucide-react",
+      "react-icons",
+      "@heroicons/react",
+      "@tabler/icons-react",
+      "@phosphor-icons/react",
+      "@fortawesome/fontawesome-svg-core"
+    ],
+    "toast": [
+      "sonner",
+      "react-hot-toast",
+      "react-toastify",
+      "notistack"
+    ],
+    "charts": [
+      "echarts",
+      "recharts",
+      "chart.js",
+      "@nivo/core",
+      "apexcharts",
+      "highcharts"
+    ],
+    "data-grid": [
+      "tabulator-tables",
+      "ag-grid-community",
+      "@tanstack/react-table",
+      "handsontable"
+    ],
+    "visual-testing": [
+      "@playwright/test",
+      "playwright",
+      "cypress",
+      "puppeteer"
+    ]
+  }
+}
